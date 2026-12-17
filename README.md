@@ -37,6 +37,24 @@ Tradução de **Shakedown: Hawaii** para português do Brasil, com diálogos, ob
 
 ![Menu principal em português do Brasil](https://images.steamusercontent.com/ugc/10479375338144311864/0BB774805F25A3065613B390CB7045398835D86D/)
 
+### Retro City Rampage DX em jogo
+
+O assalto é na calada da noite. A fuga? Nada perfeita. Pelo menos agora dá pra entender o plano em português.
+
+Tradução de Retro City Rampage DX para português do Brasil, com diálogos, objetivos, menus e dicas adaptados.
+
+**A fuga nada perfeita**
+
+![A fuga nada perfeita em português do Brasil](https://images.steamusercontent.com/ugc/9906465299880645215/135B461005713B86C10B16E833820DC37C0D7DDE/)
+
+**Objetivo de missão: Entre no carro**
+
+![Objetivo de missão: Entre no carro em português do Brasil](https://images.steamusercontent.com/ugc/11913246720417985745/5BB4C5E5E275551709B3E865D7AF5BBA1A6FA224/)
+
+**Menu principal**
+
+![Menu principal em português do Brasil](https://images.steamusercontent.com/ugc/18337220417865326391/203541594D5D6A2B7F4DC60BD43944D7B5A82349/)
+
 ### Encontrou uma linha estranha?
 
 Abra um [relato](https://github.com/vampyoung666-cpu/vblank-ptbr/issues) com o nome do jogo, a missão, o texto que apareceu e, se possível, uma captura.
