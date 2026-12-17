@@ -1,6 +1,6 @@
 # Traduções PT-BR da Vblank
 
-**Shakedown: Hawaii** e **Retro City Rampage DX** em português do Brasil, nas edições Steam para Windows. São patches comunitários: o download não inclui os jogos.
+**Shakedown: Hawaii** e **Retro City Rampage DX** em português do Brasil, nas edições Steam para Windows. São patches de tradução: o download não inclui os jogos.
 
 
 ### [Baixar os instaladores 1.0](https://github.com/vampyoung666-cpu/vblank-ptbr/releases/tag/v1.0)
@@ -12,6 +12,10 @@
 Para desfazer, abra o mesmo instalador e use **Restaurar backup** na tela da pasta do jogo. A tradução não altera os saves. Consulte o [lançamento 1.0](https://github.com/vampyoung666-cpu/vblank-ptbr/releases/tag/v1.0) para ver os builds testados, a cobertura do teste e a soma de verificação dos arquivos.
 
 ### Shakedown: Hawaii em jogo
+
+Em Shakedown: Hawaii, até o canudinho tem taxa. A tradução, pelo menos, é de graça.
+
+Tradução de **Shakedown: Hawaii** para português do Brasil, com diálogos, objetivos e menus adaptados sem perder o humor do jogo. O instalador é pra versão Steam no Windows e não mexe nos seus saves.
 
 **Diálogo sobre o tônico**
 
@@ -37,4 +41,4 @@ Para desfazer, abra o mesmo instalador e use **Restaurar backup** na tela da pas
 
 Abra um [relato](https://github.com/vampyoung666-cpu/vblank-ptbr/issues) com o nome do jogo, a missão, o texto que apareceu e, se possível, uma captura.
 
-**Localização PT-BR:** Boxxy. **Jogos e ícones originais:** Vblank Entertainment. Projeto de fãs, não oficial.
+**Jogos e ícones originais:** Vblank Entertainment. Projeto de fãs, não oficial.
